@@ -1,0 +1,80 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: white;
+}
+
+canvas {
+  background: #fff;
+  border: 2px solid #222;
+}
+
+.container {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+}
+
+.toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 10px;
+  background: white;
+  border: 2px solid black;
+}
+
+.toolbar button {
+  width: 44px;
+  height: 44px;
+  font-size: 20px;
+  cursor: pointer;
+  background: white;
+  border: 2px solid black;
+}
+
+.toolbar button:hover {
+  background: white;
+}
+
+.toolbar button.active {
+  background: black;
+  color: white;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.controls {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.size-slider{
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  background: white;
+  border: 2px black;
+  border: 2px solid black;
+}
+
+
+.palette {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: white;
+  border: 2px solid black;
+  font-size: 18px;
+}
+
